@@ -1,0 +1,1 @@
+"C:\Users\C006232\AppData\Local\Programs\pgAdmin 4\runtime\psql.exe" -h localhost -p 5432 -U postgres -d Walsonsverify -f "C:\Users\C006232\Downloads\dump-WalsonsVerify-202612221332.sql"
